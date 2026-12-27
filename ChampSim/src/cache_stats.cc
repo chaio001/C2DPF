@@ -1,0 +1,23 @@
+#include "cache_stats.h"
+
+cache_stats operator-(cache_stats lhs, cache_stats rhs)
+{
+  cache_stats result;
+  result.name = lhs.name;
+  result.pf_requested = lhs.pf_requested - rhs.pf_requested;
+  result.pf_issued = lhs.pf_issued - rhs.pf_issued;
+  result.pf_useful = lhs.pf_useful - rhs.pf_useful;
+  result.pf_useless = lhs.pf_useless - rhs.pf_useless;
+  result.pf_fill = lhs.pf_fill - rhs.pf_fill;
+  for (std::size_t i = 0; i < result.outgoing.size(); ++i)
+    result.outgoing[i] = lhs.outgoing[i] - rhs.outgoing[i];
+  result.outgoing_instr_load = lhs.outgoing_instr_load - rhs.outgoing_instr_load;
+
+  result.hits = lhs.hits - rhs.hits;
+  result.misses = lhs.misses - rhs.misses;
+  result.mshr_merge = lhs.mshr_merge - rhs.mshr_merge;
+  result.mshr_return = lhs.mshr_return - rhs.mshr_return;
+
+  result.total_miss_latency_cycles = lhs.total_miss_latency_cycles - rhs.total_miss_latency_cycles;
+  return result;
+}

@@ -1,0 +1,42 @@
+# Notebook-only material
+/项目转接包/
+/ChampSim/reports/
+/ChampSim/analysis/
+
+# Historical configurations for removed prefetchers
+/ChampSim/experiment/MyConfig/artemis_active/
+/ChampSim/experiment/MyConfig/artemis_active_env/
+/ChampSim/experiment/MyConfig/pythia_horizon/
+/ChampSim/experiment/MyConfig/pythia_phase/
+
+# Build outputs and installed dependencies
+**/bin/
+**/obj/
+**/vcpkg_installed/
+
+# Experiment outputs and logs
+**/results/
+**/results_*/
+**/parallel_logs/
+**/full_81x4/
+**/oldresults/
+**/comparison/
+**/figures/
+**/q_figures/
+**/llc800/
+**/q4_epoch1000/
+**/*.log
+
+# Trace inputs and generated CSV data
+**/*.trace
+**/*.trace.gz
+**/*.trace.xz
+**/*.trace.bz2
+**/*.champsimtrace
+**/*.champsimtrace.gz
+**/*.champsimtrace.xz
+**/*.champsimtrace.bz2
+**/*.csv
+
+# Python bytecode cache
+**/__pycache__/
